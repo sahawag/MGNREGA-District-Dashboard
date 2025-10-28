@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MGNREGA District Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>MGNREGA District Dashboard</h1>
+    <p>Track rural employment progress in your district</p>
+  </header>
+
+  <main>
+    <div class="selector">
+      <label for="stateSelect">Select State:</label>
+      <select id="stateSelect"></select>
+
+      <label for="districtSelect">Select District:</label>
+      <select id="districtSelect"></select>
+
+      <button id="loadBtn">Show Data</button>
+    </div>
+
+    <div id="loading" class="hidden">⏳ Fetching latest data...</div>
+    <div id="error" class="hidden"></div>
+
+    <div id="result" class="hidden">
+      <h2 id="districtTitle"></h2>
+      <canvas id="chart" width="400" height="200"></canvas>
+
+      <div class="stats">
+        <p><strong>Total Households Worked:</strong> <span id="households"></span></p>
+        <p><strong>Persondays Generated:</strong> <span id="persondays"></span></p>
+        <p><strong>Women Participation (%):</strong> <span id="women"></span></p>
+        <p><strong>Current Month:</strong> <span id="month"></span></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made for citizens — simple, visual, and accessible for everyone.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
